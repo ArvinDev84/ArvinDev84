@@ -5,4 +5,4 @@
 </div>
 
 <h3>My Experience: <h3/>
-<img src='https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,typescript,react,git,github,supabase' alt='experiences' />
+<img src='https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,typescript,react,git,github,supabase&perline=5' alt='experiences' />
